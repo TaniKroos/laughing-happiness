@@ -1,0 +1,48 @@
+2026-05-10 14:40:03 [INFO] Application started
+2026-05-10 14:40:03 [DEBUG] Loading configuration...
+2026-05-10 14:40:03 [WARN] Configuration file not found, using defaults
+2026-05-10 14:40:03 [ERROR] Failed to connect to database
+2026-05-10 14:40:03 [FATAL] System crashed due to unrecoverable error
+2026-05-10 14:40:03 [FATAL] Thread 0: Operation 0
+2026-05-10 14:40:03 [DEBUG] Thread 3: Operation 0
+2026-05-10 14:40:03 [FATAL] Thread 4: Operation 0
+2026-05-10 14:40:03 [FATAL] Thread 1: Operation 0
+2026-05-10 14:40:03 [INFO] Thread 2: Operation 0
+2026-05-10 14:40:03 [ERROR] Thread 0: Operation 1
+2026-05-10 14:40:03 [WARN] Thread 1: Operation 1
+2026-05-10 14:40:03 [FATAL] Thread 4: Operation 1
+2026-05-10 14:40:03 [FATAL] Thread 1: Operation 2
+2026-05-10 14:40:03 [INFO] Thread 2: Operation 1
+2026-05-10 14:40:03 [FATAL] Thread 0: Operation 2
+2026-05-10 14:40:03 [DEBUG] Thread 3: Operation 1
+2026-05-10 14:40:03 [WARN] Thread 4: Operation 2
+2026-05-10 14:40:03 [FATAL] Thread 3: Operation 2
+2026-05-10 14:40:03 [ERROR] Thread 2: Operation 2
+2026-05-10 14:40:04 [ERROR] should appear
+2026-05-10 14:40:04 [FATAL] should appear
+2026-05-10 14:40:04 [INFO] Now using SimpleFormatter on console
+2026-05-10 14:40:04 [INFO] This message goes to Console, File, AND simulated DB
+2026-05-10 14:41:28 [INFO] Application started
+2026-05-10 14:41:28 [DEBUG] Loading configuration...
+2026-05-10 14:41:28 [WARN] Configuration file not found, using defaults
+2026-05-10 14:41:28 [ERROR] Failed to connect to database
+2026-05-10 14:41:28 [FATAL] System crashed due to unrecoverable error
+2026-05-10 14:41:28 [FATAL] Thread 2: Operation 0
+2026-05-10 14:41:28 [DEBUG] Thread 0: Operation 0
+2026-05-10 14:41:28 [DEBUG] Thread 1: Operation 0
+2026-05-10 14:41:28 [FATAL] Thread 4: Operation 0
+2026-05-10 14:41:28 [FATAL] Thread 3: Operation 0
+2026-05-10 14:41:28 [ERROR] Thread 3: Operation 1
+2026-05-10 14:41:28 [WARN] Thread 1: Operation 1
+2026-05-10 14:41:28 [INFO] Thread 4: Operation 1
+2026-05-10 14:41:28 [DEBUG] Thread 2: Operation 1
+2026-05-10 14:41:28 [ERROR] Thread 0: Operation 1
+2026-05-10 14:41:28 [DEBUG] Thread 4: Operation 2
+2026-05-10 14:41:28 [INFO] Thread 3: Operation 2
+2026-05-10 14:41:28 [INFO] Thread 1: Operation 2
+2026-05-10 14:41:28 [DEBUG] Thread 2: Operation 2
+2026-05-10 14:41:28 [INFO] Thread 0: Operation 2
+2026-05-10 14:41:29 [ERROR] should appear
+2026-05-10 14:41:29 [FATAL] should appear
+2026-05-10 14:41:29 [INFO] Now using SimpleFormatter on console
+2026-05-10 14:41:29 [INFO] This message goes to Console, File, AND simulated DB
